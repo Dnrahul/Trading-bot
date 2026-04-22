@@ -2,6 +2,13 @@
 
 A Python-based trading bot for Binance Futures Testnet, featuring both a command-line interface (CLI) and a web-based user interface (UI) built with Streamlit. This project demonstrates clean architecture, modular design, and production-ready practices for automated trading.
 
+
+## 🚀 Live Demo
+Check out the live version of the project here:
+
+👉 [Trading Bot](https://trading-bot-xqkgza9xr4qxmixgwfju56.streamlit.app/)
+
+An AI-powered trading bot with an interactive dashboard for real-time insights and automated strategies.
 ## Features
 
 - **Order Types**: Place MARKET (immediate execution) and LIMIT (specified price) orders
